@@ -1,0 +1,230 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #d4fc79, #96e6a1);
+    min-height: 100vh;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #134e5e, #71b280);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #e0ffe8;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.form-section,
+.employees-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+h2 {
+    color: #134e5e;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #71b280;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #444;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #27ae60;
+    box-shadow: 0 0 5px rgba(39,174,96,0.3);
+}
+
+textarea {
+    height: 85px;
+    resize: vertical;
+}
+
+button {
+    padding: 11px 17px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+    background: #27ae60;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+#submitBtn {
+    width: 100%;
+    background: linear-gradient(90deg, #11998e, #38ef7d);
+    font-size: 16px;
+}
+
+#cancelBtn {
+    width: 100%;
+    margin-top: 10px;
+    background: #555;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    min-width: 0;
+}
+
+#searchBtn {
+    background: #2980b9;
+}
+
+#showAllBtn {
+    background: #16a085;
+}
+
+.employee-list {
+    display: grid;
+    gap: 15px;
+}
+
+.employee-card {
+    background: #f0fff4;
+    border-left: 5px solid #27ae60;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.employee-card h3 {
+    color: #147d50;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.employee-card p {
+    margin: 7px 0;
+    color: #444;
+    overflow-wrap: anywhere;
+}
+
+.score {
+    font-weight: bold;
+    color: #16834a;
+}
+
+.employee-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.edit-btn {
+    background: #2980b9;
+}
+
+.delete-btn {
+    background: #e74c3c;
+}
+
+.loading,
+.empty {
+    text-align: center;
+    color: #777;
+    padding: 20px;
+}
+
+#message {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.success {
+    color: #16834a;
+}
+
+.error {
+    color: #e74c3c;
+}
+
+footer {
+    background: #134e5e;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+@media (max-width: 850px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    .search-box input {
+        flex-basis: 100%;
+    }
+
+    .search-box button {
+        flex: 1;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}

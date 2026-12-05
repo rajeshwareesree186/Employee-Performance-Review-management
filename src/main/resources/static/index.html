@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Performance Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>⭐ Employee Performance Review</h1>
+        <p>Track Performance | Review Progress | Build Success</p>
+    </header>
+
+    <div class="container">
+
+        <section class="form-section">
+
+            <h2 id="formTitle">Add Employee Review</h2>
+
+            <form id="employeeForm">
+
+                <input type="hidden" id="employeeId">
+
+                <div class="form-group">
+                    <label>Employee Name</label>
+                    <input type="text" id="empName"
+                        placeholder="Enter employee name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Employee Code</label>
+                    <input type="text" id="empCode"
+                        placeholder="Enter employee code" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Department</label>
+                    <select id="department" required>
+                        <option value="">Select Department</option>
+                        <option value="IT">IT</option>
+                        <option value="HR">HR</option>
+                        <option value="Finance">Finance</option>
+                        <option value="Marketing">Marketing</option>
+                        <option value="Sales">Sales</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Review Period</label>
+                    <input type="text" id="reviewPeriod"
+                        placeholder="Example: 2026" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Performance Score</label>
+                    <input type="number" id="performanceScore"
+                        min="0" max="100" step="0.1"
+                        placeholder="Enter score (0-100)" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Reviewer Name</label>
+                    <input type="text" id="reviewerName"
+                        placeholder="Enter reviewer name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Review Date</label>
+                    <input type="date" id="reviewDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Feedback</label>
+                    <textarea id="feedback"
+                        placeholder="Enter employee feedback"></textarea>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    Add Employee
+                </button>
+
+                <button type="button" id="cancelBtn" hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="employees-section">
+
+            <h2>Employee Reviews</h2>
+
+            <div class="search-box">
+                <input type="number" id="searchId"
+                    placeholder="Enter Employee ID">
+
+                <button type="button" id="searchBtn">
+                    Search
+                </button>
+
+                <button type="button" id="showAllBtn">
+                    Show All
+                </button>
+            </div>
+
+            <div id="message"></div>
+
+            <div id="employeeList" class="employee-list">
+                <p class="loading">Loading employees...</p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Employee Performance Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
